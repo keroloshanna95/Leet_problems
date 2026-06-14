@@ -1,0 +1,25 @@
+{
+  "name": "ps-leetcode",
+  "version": "1.0.0",
+  "main": "Add_two_numbers.js",
+  "scripts": {
+    "start": "tsx Integer_to_Roman.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keroloshanna95/Leet_problems.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/keroloshanna95/Leet_problems/issues"
+  },
+  "homepage": "https://github.com/keroloshanna95/Leet_problems#readme",
+  "description": "",
+  "devDependencies": {
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
